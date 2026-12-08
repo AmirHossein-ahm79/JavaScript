@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopBoard | Store Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Basic Icons -->
+    <link
+      href="https://cdn.boxicons.com/fonts4/4.0.0/basic/regular/400/boxicons.css"
+      rel="stylesheet"
+    />
+    <!-- Filled Icons -->
+    <link
+      href="https://cdn.boxicons.com/fonts4/4.0.0/filled/regular/400/boxicons-filled.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="#"
+          ><span class="brand-icon"><i class="bxf bx-shopping-bag"></i></span
+          ><span>Shop<span>Board</span></span></a
+        >
+        <div class="profile">
+          <span class="profile-name">Admin</span><span class="avatar" id="admin-avatar">A</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro">
+          <div>
+            <p class="eyebrow">STORE OVERVIEW</p>
+            <h1>Welcome back, Admin <span>👋</span></h1>
+            <p class="subtitle">Manage your store orders and sales easily.</p>
+          </div>
+          <div class="stats">
+            <article class="stat-card stat-orders">
+              <span class="stat-icon"><i class="bx bx-cart-1"></i></span>
+              <div>
+                <p>Total Orders</p>
+                <strong id="total-orders">0</strong>
+              </div>
+            </article>
+            <article class="stat-card stat-sales">
+              <span class="stat-icon"><i class="bx bx-bank"></i></span>
+              <div>
+                <p>Total Sales</p>
+                <strong id="total-sales">$0.00</strong>
+              </div>
+            </article>
+            <article class="stat-card stat-products">
+              <span class="stat-icon"><i class="bx bx-package"></i></span>
+              <div>
+                <p>Products Sold</p>
+                <strong id="products-sold">0</strong>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content">
+          <section class="orders-panel panel">
+            <div class="panel-heading">
+              <h2>
+                <span class="heading-mark"><i class="bxf bx-list-ul"></i></span> Orders
+              </h2>
+              <div class="order-tools">
+                <label class="search-box"
+                  ><span>⌕</span
+                  ><input
+                    id="search-input"
+                    type="search"
+                    placeholder="Search orders..."
+                    aria-label="Search orders"
+                /></label>
+                <select id="status-filter" aria-label="Filter by status">
+                  <option value="all">All Status</option>
+                  <option value="pending">Pending</option>
+                  <option value="processing">Processing</option>
+                  <option value="delivered">Delivered</option>
+                </select>
+                <button
+                  class="sort-button"
+                  id="sort-button"
+                  type="button"
+                  aria-label="Sort orders by amount"
+                >
+                  <i class="bxf bx-chevrons-up-down"></i>
+                </button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="orders-list"></tbody>
+              </table>
+              <p class="empty-message" id="empty-message" hidden>No orders found.</p>
+            </div>
+            <p class="table-note" id="orders-count">Showing 0 orders</p>
+          </section>
+
+          <aside class="add-panel panel">
+            <h2><span class="add-icon">+</span> Add New Order</h2>
+            <form id="order-form">
+              <label for="customer-input">Customer</label>
+              <input
+                id="customer-input"
+                name="customer"
+                type="text"
+                placeholder="Enter customer name"
+                required
+              />
+              <label for="product-select">Product</label>
+              <select id="product-select" name="product" required>
+                <option value="">Select product</option>
+              </select>
+              <label for="quantity-input">Quantity</label>
+              <input
+                id="quantity-input"
+                name="quantity"
+                type="number"
+                min="1"
+                step="1"
+                value="1"
+                required
+              />
+              <label for="amount-input">Unit Price ($, optional)</label>
+              <input
+                id="amount-input"
+                name="amount"
+                type="number"
+                min="0.01"
+                step="0.01"
+                placeholder="Blank uses product price"
+              />
+              <button class="add-button" type="submit">
+                <i class="bx bx-cart-2"></i><span>Add Order</span>
+              </button>
+              <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </aside>
+        </section>
+      </main>
+      <footer>ShopBoard <span>•</span> Simple store management</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
