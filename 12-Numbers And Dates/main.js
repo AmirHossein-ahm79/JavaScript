@@ -130,9 +130,10 @@
 // console.log(new Date('2020-12-22T12:00:00Z'));
 
 // console.log(new Date(2020, 1, 20, 3, 30, 0));
+// JavaScript automatically fix wrong dates fore Example here we dont have 33 days in month
 // console.log(new Date(2020, 10, 33));
 
-// Pass milliseconds based on unix time stamp
+// Pass milliseconds based on Unix Time Stamp (From Unix Epoch = 1 January 1970, 00:00:00 UTC)
 // console.log(new Date(0));
 // console.log(new Date(7 * 24 * 60 * 60 * 1000));
 
@@ -146,14 +147,82 @@
 // console.log(future.getHours());
 // console.log(future.getMinutes());
 // console.log(future.getSeconds());
+// UTC Time
 // console.log(future.toISOString());
+// unix timestamp (milliseconds)
 // console.log(future.getTime());
 
 // future.setFullYear(2050);
 // console.log(future);
 
-// Get unix timestamp (milliseconds)
+// Create date from unix time
 // console.log(new Date(1797935304006));
+// Get current time based on unix timestamp (milliseconds)
 // console.log(Date.now());
 
+/*
+  Why use Unix Timestamp?
+  - It stores dates as a simple number instead of long date strings.
+  - It makes calculating time differences easier.
+  - It is independent of time zones.
+  - It is widely used by servers and APIs to exchange date and time information.
+ */
+
+// Example: Calculate the difference between two dates in days
+// const registerDate = new Date("2026-12-01");
+// const now = new Date();
+// const difference = now - registerDate;
+
+// (24 * 60 * 60 * 1000) = Day in milliseconds
+// const days = Math.floor(difference / (24 * 60 * 60 * 1000));
+
+// console.log(`Registered ${days} days ago`);
+
+// UTC vs local time
+// const date = new Date("2026-12-22T12:00:00Z");
+// console.log(date);
+// console.log(date.getHours());
+// console.log(date.getUTCHours());
+
+// console.log(date.toString());
+// console.log(date.toISOString());
+
+// const date1 = new Date("2026-12-22T12:00:00Z");
+// const date2 = new Date("2026-12-22T15:30:00+03:30");
+// console.log(date1.getTime() === date2.getTime());
+
+// difference between local time and UTC in minutes.
+// const date = new Date();
+// console.log(date.getTimezoneOffset());
+
 // ========================================
+
+// Date Internationalization
+
+// const now = new Date();
+// console.log(now);
+
+// const usDateFormatter = new Intl.DateTimeFormat("en-US");
+// const germanDateFormatter = new Intl.DateTimeFormat("de-DE");
+// const persianDateFormatter = new Intl.DateTimeFormat("fa-IR");
+
+// console.log(`Us Date : ${usDateFormatter.format(now)}`);
+// console.log(`German Date : ${germanDateFormatter.format(now)}`);
+// console.log(`Persian Date : ${persianDateFormatter.format(now)}`);
+
+// Using Options:
+// const now = new Date();
+// const options = {
+//   year: "numeric",
+//   month: "long",
+//   day: "numeric",
+//   hour: "numeric",
+//   minute: "numeric",
+//   second: "numeric",
+// };
+// const usDateFormatter = new Intl.DateTimeFormat("en-US", options);
+// console.log(`Us Date : ${usDateFormatter.format(now)}`);
+
+// Get user locale
+// const locale = navigator.language;
+// console.log(locale);
