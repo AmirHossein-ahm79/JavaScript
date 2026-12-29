@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Delegation Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h2>Task Manager</h2>
+
+      <div class="input-group">
+        <input type="text" id="task-input" placeholder="New task..." />
+        <button id="add-btn">Add</button>
+      </div>
+
+      <ul id="task-list">
+        <li>
+          <span>Learn Event Bubbling</span>
+          <button class="delete-btn">Delete</button>
+        </li>
+        <li>
+          <span>Master Event Delegation</span>
+          <button class="delete-btn">Delete</button>
+        </li>
+      </ul>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

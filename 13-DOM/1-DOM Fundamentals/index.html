@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS DOM Basics Playground</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container" id="app">
+      <header class="header">
+        <h1 id="main-title" class="title">DOM Playground</h1>
+        <p class="subtitle">Practice selecting, creating, and styling elements</p>
+      </header>
+
+      <!-- Target element for Attributes, Data attributes, Styles, and Classes -->
+      <section class="card" id="user-card" data-user-id="42" data-role="instructor">
+        <img id="avatar" src="alex.webp" alt="Profile Avatar" class="profile-img" quality="high" />
+
+        <h2 class="card-title">Alex Morgan</h2>
+        <p class="card-text">Frontend Developer & Instructor</p>
+      </section>
+
+      <!-- Target list for querySelectorAll, getElementsByClassName, removeChild -->
+      <ul class="item-list" id="topics-list">
+        <li class="item">Selecting Elements</li>
+        <li class="item">Creating Elements</li>
+        <li class="item">Styles & Classes</li>
+      </ul>
+
+      <!-- Target buttons for prepend, append, before, after, cloneNode -->
+      <div class="btn-group">
+        <button class="btn btn-primary" id="btn-action">Action Button</button>
+        <button class="btn btn-secondary" id="btn-toggle">Toggle Highlight</button>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

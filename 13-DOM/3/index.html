@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Events Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="card">
+        <h2>JS Events Playground</h2>
+        
+        <div id="hover-box" class="box">
+            Hover over me (mouseenter)
+        </div>
+
+        <div class="actions">
+            <!-- 1. Inline HTML Attribute -->
+            <button onclick="handleInline()">1. HTML Attribute</button>
+            
+            <!-- 2. DOM Property -->
+            <button id="prop-btn">2. DOM Property</button>
+            
+            <!-- 3. addEventListener -->
+            <button id="listener-btn">3. addEventListener</button>
+        </div>
+
+        <p id="output">Event log will appear here...</p>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

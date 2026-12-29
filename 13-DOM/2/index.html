@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Scroll & Coordinates</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <button class="btn btn-primary" id="btn-to-s2">Go to Section 2 (scrollTo)</button>
+
+      <button class="btn btn-accent" id="btn-to-s3">Go to Section 3 (scrollIntoView)</button>
+
+      <button class="btn btn-secondary" id="btn-log">Log Coordinates</button>
+
+      <button class="btn btn-secondary" id="btn-top">Back to Top</button>
+    </nav>
+
+    <main class="container">
+      <section class="section s1" id="section-1">
+        <h1>Section 1</h1>
+        <p>Open DevTools Console and click the buttons above.</p>
+      </section>
+
+      <section class="section s2" id="section-2">
+        <h2>Section 2</h2>
+        <p>Target for classic <code>scrollTo()</code>.</p>
+      </section>
+
+      <section class="section s3" id="section-3">
+        <h2>Section 3</h2>
+        <p>Target for modern <code>scrollIntoView()</code>.</p>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

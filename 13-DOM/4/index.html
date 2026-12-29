@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Event Propagation Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h2>Event Propagation</h2>
+
+    <div class="controls">
+      <label><input type="checkbox" id="captureToggle"> Capturing Phase</label>
+      <label><input type="checkbox" id="stopToggle"> Stop Propagation (on Parent)</label>
+      <button id="clearBtn">Clear Log</button>
+    </div>
+
+    <div id="grandparent" class="box grandparent">
+      Grandparent
+      <div id="parent" class="box parent">
+        Parent
+        <button id="child" class="box child">Child (Click Me)</button>
+      </div>
+    </div>
+
+    <ul id="log" class="log-list"></ul>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

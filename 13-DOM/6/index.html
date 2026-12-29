@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Intersection Observer - Storytelling</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fixed background image layer behind all chapters -->
+  <div class="bg-layer" id="bg-layer"></div>
+
+  <header class="status-bar">
+    <span>Current Chapter: <strong id="active-chapter">Intro</strong></span>
+  </header>
+
+  <main>
+    <section
+      class="chapter"
+      data-title="Chapter 1: The Departure"
+      data-bg="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80"
+    >
+      <div class="card">
+        <h2>01. The Departure</h2>
+        <p>Every journey starts with a single step into the unknown.</p>
+      </div>
+    </section>
+
+    <section
+      class="chapter"
+      data-title="Chapter 2: The Forest"
+      data-bg="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=80"
+    >
+      <div class="card">
+        <h2>02. The Forest</h2>
+        <p>Challenges appear when the path becomes unclear.</p>
+      </div>
+    </section>
+
+    <section
+      class="chapter"
+      data-title="Chapter 3: The Peak"
+      data-bg="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=80"
+    >
+      <div class="card">
+        <h2>03. The Peak</h2>
+        <p>Persistence turns obstacles into a clear view.</p>
+      </div>
+    </section>
+
+    <section
+      class="chapter"
+      data-title="Chapter 4: The Return"
+      data-bg="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80"
+    >
+      <div class="card">
+        <h2>04. The Return</h2>
+        <p>You arrive back where you started, but wiser.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
